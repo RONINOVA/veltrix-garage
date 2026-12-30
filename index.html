@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>VELTRIX | تعمیرگاه تعاملی</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <strong>◢ VELTRIX</strong
+    ><a
+      href="about.html"
+      style="color: inherit; text-decoration: none; font-size: 14px"
+      >درباره ما</a
+    ><button id="theme" aria-label="تغییر حالت روشن و تاریک">◐</button>
+  </header>
+  <main>
+    <section>
+      <div class="bar">
+        <select id="model" aria-label="مدل خودرو"></select
+        ><small>VIRTUAL GARAGE / 01</small>
+      </div>
+      <div id="stage" dir="ltr"></div>
+      <div id="palette">
+        <label title="انتخاب رنگ دلخواه"
+          >طیف کامل <input type="color" id="custom"
+        /></label>
+      </div>
+    </section>
+    <aside>
+      <small>FAULT SIMULATOR</small>
+      <h1>ماشین چه مشکلی داره؟</h1>
+      <form>
+        <input
+          id="query"
+          placeholder="مثلاً لاستیک جلو پنچر شده"
+          aria-label="شرح مشکل"
+        /><button>نمایش</button>
+      </form>
+      <div id="faults"></div>
+      <p aria-live="polite" id="status"></p>
+      <button id="reset">↻ بازگشت به حالت سالم</button>
+    </aside>
+  </main>
+  <footer>
+    شبیه‌ساز تصویری • مدل‌ها مفهومی‌اند. این نمایش جای تشخیص مکانیک را نمی‌گیرد.
+  </footer>
+  <canvas hidden></canvas>
+  <script src="app.js"></script>
+  <script src="theme.js"></script>
+</html>
